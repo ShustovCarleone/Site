@@ -1,0 +1,195 @@
+{
+  "creators": [
+    {
+      "login": "laura_mif_prasenz",
+      "name": "Laura_mif",
+      "url": "https://www.twitch.tv/laura_mif_prasenz",
+      "avatar": "assets/images/streamers/laura_mif_prasenz.png",
+      "character": "laura_mif",
+      "animation": "assets/images/pixel-vtubers/laura_mif-idle.webp",
+      "still": "assets/images/pixel-vtubers/laura_mif-idle.png"
+    },
+    {
+      "login": "nisemom",
+      "name": "Nisemom",
+      "url": "https://www.twitch.tv/nisemom",
+      "avatar": "assets/images/streamers/nisemom.png",
+      "character": "nisemom",
+      "animation": "assets/images/pixel-vtubers/nisemom-idle.webp",
+      "still": "assets/images/pixel-vtubers/nisemom-idle.png"
+    },
+    {
+      "login": "vinsvas_vs",
+      "name": "Vin[s]Vas",
+      "url": "https://www.twitch.tv/vinsvas_vs",
+      "avatar": "assets/images/streamers/vinsvas_vs.png",
+      "character": "vinsvas_vs",
+      "animation": "assets/images/pixel-vtubers/vinsvas_vs-idle.webp",
+      "still": "assets/images/pixel-vtubers/vinsvas_vs-idle.png"
+    },
+    {
+      "login": "miss_evasya",
+      "name": "miss_evasya",
+      "url": "https://www.twitch.tv/miss_evasya",
+      "avatar": "assets/images/streamers/miss_evasya.png",
+      "character": null,
+      "animation": null,
+      "still": null
+    },
+    {
+      "login": "myrreska",
+      "name": "Myrreska",
+      "url": "https://www.twitch.tv/myrreska",
+      "avatar": "assets/images/streamers/myrreska.png",
+      "character": "myrreska",
+      "animation": "assets/images/pixel-vtubers/myrreska-idle.webp",
+      "still": "assets/images/pixel-vtubers/myrreska-idle.png"
+    },
+    {
+      "login": "xdongin",
+      "name": "xdongin",
+      "url": "https://www.twitch.tv/xdongin",
+      "avatar": "assets/images/streamers/xdongin.png",
+      "character": "xdongin",
+      "animation": "assets/images/pixel-vtubers/xdongin-idle.webp",
+      "still": "assets/images/pixel-vtubers/xdongin-idle.png"
+    },
+    {
+      "login": "luka_svetlov",
+      "name": "Luka_Svetlov",
+      "url": "https://www.twitch.tv/luka_svetlov",
+      "avatar": "assets/images/streamers/luka_svetlov.png",
+      "character": null,
+      "animation": null,
+      "still": null
+    },
+    {
+      "login": "plurrrentia",
+      "name": "Plurrentia",
+      "url": "https://www.twitch.tv/plurrrentia",
+      "avatar": "assets/images/streamers/plurrrentia.png",
+      "character": "plurrentia",
+      "animation": "assets/images/pixel-vtubers/plurrentia-idle.webp",
+      "still": "assets/images/pixel-vtubers/plurrentia-idle.png"
+    },
+    {
+      "login": "akita_osi",
+      "name": "akita_osi",
+      "url": "https://www.twitch.tv/akita_osi",
+      "avatar": "assets/images/streamers/akita_osi.png",
+      "character": "akita_osi",
+      "animation": "assets/images/pixel-vtubers/akita_osi-idle.webp",
+      "still": "assets/images/pixel-vtubers/akita_osi-idle.png"
+    }
+  ],
+  "gallery": [
+    {
+      "game": "gremlins",
+      "caption": "gallery.chaos",
+      "images": {
+        "en": "assets/media/pixel/en/01-chaos-desktop.png",
+        "uk": "assets/media/pixel/uk/01-chaos-desktop.png",
+        "ru": "assets/media/pixel/ru/01-chaos-desktop.png"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.vtubers",
+      "images": {
+        "en": "assets/media/pixel/en/02-vtubers.png",
+        "uk": "assets/media/pixel/uk/02-vtubers.png",
+        "ru": "assets/media/pixel/ru/02-vtubers.png"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.editor",
+      "images": {
+        "en": "assets/media/pixel/en/03-character-editor.png",
+        "uk": "assets/media/pixel/uk/03-character-editor.png",
+        "ru": "assets/media/pixel/ru/03-character-editor.png"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.characters",
+      "images": {
+        "en": "assets/media/pixel/en/04-characters.png",
+        "uk": "assets/media/pixel/uk/04-characters.png",
+        "ru": "assets/media/pixel/ru/04-characters.png"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.effects",
+      "images": {
+        "en": "assets/media/pixel/en/05-chaos-settings.png",
+        "uk": "assets/media/pixel/uk/05-chaos-settings.png",
+        "ru": "assets/media/pixel/ru/05-chaos-settings.png"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.stream",
+      "images": {
+        "en": "assets/media/pixel/en/06-stream-overview.png",
+        "uk": "assets/media/pixel/uk/06-stream-overview.png",
+        "ru": "assets/media/pixel/ru/06-stream-overview.png"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.workshop",
+      "images": {
+        "en": "assets/media/pixel/en/07-workshop.png",
+        "uk": "assets/media/pixel/uk/07-workshop.png",
+        "ru": "assets/media/pixel/ru/07-workshop.png"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.clockwork",
+      "images": {
+        "en": "assets/media/pixel/en/08-clockwork-desktop.png",
+        "uk": "assets/media/pixel/uk/08-clockwork-desktop.png",
+        "ru": "assets/media/pixel/ru/08-clockwork-desktop.png"
+      }
+    },
+    {
+      "game": "violet",
+      "caption": "gallery.violet1",
+      "images": {
+        "en": "assets/media/violet/screenshot-1.jpg",
+        "uk": "assets/media/violet/screenshot-1.jpg",
+        "ru": "assets/media/violet/screenshot-1.jpg"
+      }
+    },
+    {
+      "game": "violet",
+      "caption": "gallery.violet2",
+      "images": {
+        "en": "assets/media/violet/screenshot-2.jpg",
+        "uk": "assets/media/violet/screenshot-2.jpg",
+        "ru": "assets/media/violet/screenshot-2.jpg"
+      }
+    },
+    {
+      "game": "violet",
+      "caption": "gallery.violet3",
+      "images": {
+        "en": "assets/media/violet/screenshot-3.jpg",
+        "uk": "assets/media/violet/screenshot-3.jpg",
+        "ru": "assets/media/violet/screenshot-3.jpg"
+      }
+    },
+    {
+      "game": "violet",
+      "caption": "gallery.violet4",
+      "images": {
+        "en": "assets/media/violet/screenshot-4.jpg",
+        "uk": "assets/media/violet/screenshot-4.jpg",
+        "ru": "assets/media/violet/screenshot-4.jpg"
+      }
+    }
+  ]
+}
