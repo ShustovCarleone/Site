@@ -23,16 +23,6 @@ const creators = featured.map(person => {
     avatar:'assets/images/streamers/' + person.login + '.png', character:character?.id || saved?.character || null,
     animation, still};
 });
-const screenshotFiles = ['01-chaos-desktop.png','02-vtubers.png','03-character-editor.png','04-characters.png','05-chaos-settings.png','06-stream-overview.png','07-workshop.png','08-clockwork-desktop.png'];
-const captions = ['gallery.chaos','gallery.vtubers','gallery.editor','gallery.characters','gallery.effects','gallery.stream','gallery.workshop','gallery.clockwork'];
-const gallery = screenshotFiles.map((file, index) => {
-  const images = {};
-  for (const lang of ['en', 'uk', 'ru']) {
-    const suffix = lang === 'en' ? '' : '-' + lang;
-    const target = 'assets/media/pixel/' + lang + '/' + file;
-    copy(path.join(app, 'output/steam-screenshots-vtubers-1920x1080-2026-11-04' + suffix, file), path.join(site, target));
-    images[lang] = target;
-  }
-  return {game:'gremlins', caption:captions[index], images};
-});
+// The gallery uses the Steam store screenshots in assets/media/steam; keep it as it is.
+const gallery = current.gallery;
 fs.writeFileSync(catalogPath, JSON.stringify({ creators, gallery, characters: current.characters }, null, 2) + '\n');

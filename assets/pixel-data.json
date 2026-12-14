@@ -10,76 +10,13 @@
       "still": "assets/images/pixel-vtubers/aki_goru-idle.png"
     },
     {
-      "login": "liina_min",
-      "name": "Liina_min",
-      "url": "https://www.twitch.tv/liina_min/about",
-      "avatar": "assets/images/streamers/liina_min.png",
-      "character": "liina_min",
-      "animation": "assets/images/pixel-vtubers/liina_min-idle.webp",
-      "still": "assets/images/pixel-vtubers/liina_min-idle.png"
-    },
-    {
-      "login": "sumin207",
-      "name": "Sumin",
-      "url": "https://www.twitch.tv/sumin207",
-      "avatar": "assets/images/streamers/sumin207.png",
-      "character": "sumin207",
-      "animation": "assets/images/pixel-vtubers/sumin207-idle.webp",
-      "still": "assets/images/pixel-vtubers/sumin207-idle.png"
-    },
-    {
-      "login": "qumelly01",
-      "name": "Qumelly",
-      "url": "https://www.twitch.tv/qumelly01",
-      "avatar": "assets/images/streamers/qumelly01.png",
-      "character": "qumelly01",
-      "animation": "assets/images/pixel-vtubers/qumelly01-idle.webp",
-      "still": "assets/images/pixel-vtubers/qumelly01-idle.png"
-    },
-    {
-      "login": "lainlian",
-      "name": "Lainlian",
-      "url": "https://www.twitch.tv/lainlian",
-      "avatar": "assets/images/streamers/lainlian.png",
-      "character": "lainlian",
-      "animation": "assets/images/pixel-vtubers/lainlian-idle.webp",
-      "still": "assets/images/pixel-vtubers/lainlian-idle.png"
-    },
-    {
-      "login": "korora_1",
-      "name": "Korora",
-      "url": "https://www.twitch.tv/korora_1",
-      "avatar": "assets/images/streamers/korora_1.png",
-      "character": "korora_1",
-      "animation": "assets/images/pixel-vtubers/korora_1-idle.webp",
-      "still": "assets/images/pixel-vtubers/korora_1-idle.png"
-    },
-    {
-      "login": "msvulpes",
-      "name": "MsVulpes",
-      "url": "https://www.twitch.tv/msvulpes",
-      "avatar": "assets/images/streamers/msvulpes.png",
-      "character": "msvulpes",
-      "animation": "assets/images/pixel-vtubers/msvulpes-idle.webp",
-      "still": "assets/images/pixel-vtubers/msvulpes-idle.png"
-    },
-    {
-      "login": "lucavtuber",
-      "name": "LucaVtuber",
-      "url": "https://www.twitch.tv/lucavtuber",
-      "avatar": "assets/images/streamers/lucavtuber.png",
-      "character": "lucavtuber",
-      "animation": "assets/images/pixel-vtubers/lucavtuber-idle.webp",
-      "still": "assets/images/pixel-vtubers/lucavtuber-idle.png"
-    },
-    {
-      "login": "honeymurra",
-      "name": "Honeymurra",
-      "url": "https://www.twitch.tv/honeymurra/about",
-      "avatar": "assets/images/streamers/honeymurra.png",
-      "character": null,
-      "animation": null,
-      "still": null
+      "login": "akita_osi",
+      "name": "akita_osi",
+      "url": "https://www.twitch.tv/akita_osi",
+      "avatar": "assets/images/streamers/akita_osi.png",
+      "character": "akita_osi",
+      "animation": "assets/images/pixel-vtubers/akita_osi-idle.webp",
+      "still": "assets/images/pixel-vtubers/akita_osi-idle.png"
     },
     {
       "login": "badly24na7",
@@ -91,15 +28,6 @@
       "still": null
     },
     {
-      "login": "strimerslavik",
-      "name": "StrimerSlavik",
-      "url": "https://www.twitch.tv/strimerslavik",
-      "avatar": "assets/images/streamers/strimerslavik.png",
-      "character": "strimerslavik",
-      "animation": "assets/images/pixel-vtubers/strimerslavik-stay.gif",
-      "still": "assets/images/pixel-vtubers/strimerslavik-idle.png"
-    },
-    {
       "login": "borschxo",
       "name": "borschxo",
       "url": "https://www.twitch.tv/borschxo",
@@ -107,6 +35,33 @@
       "character": "borschxo",
       "animation": "assets/images/pixel-vtubers/borschxo-stay.gif",
       "still": "assets/images/pixel-vtubers/borschxo-idle.png"
+    },
+    {
+      "login": "honeymurra",
+      "name": "Honeymurra",
+      "url": "https://www.twitch.tv/honeymurra/about",
+      "avatar": "assets/images/streamers/honeymurra.png",
+      "character": null,
+      "animation": null,
+      "still": null
+    },
+    {
+      "login": "korora_1",
+      "name": "Korora",
+      "url": "https://www.twitch.tv/korora_1",
+      "avatar": "assets/images/streamers/korora_1.png",
+      "character": "korora_1",
+      "animation": "assets/images/pixel-vtubers/korora_1-idle.webp",
+      "still": "assets/images/pixel-vtubers/korora_1-idle.png"
+    },
+    {
+      "login": "lainlian",
+      "name": "Lainlian",
+      "url": "https://www.twitch.tv/lainlian",
+      "avatar": "assets/images/streamers/lainlian.png",
+      "character": "lainlian",
+      "animation": "assets/images/pixel-vtubers/lainlian-idle.webp",
+      "still": "assets/images/pixel-vtubers/lainlian-idle.png"
     },
     {
       "login": "laura_mif_prasenz",
@@ -118,49 +73,22 @@
       "still": "assets/images/pixel-vtubers/laura_mif-idle.png"
     },
     {
-      "login": "nisemom",
-      "name": "Nisemom",
-      "url": "https://www.twitch.tv/nisemom",
-      "avatar": "assets/images/streamers/nisemom.png",
-      "character": "nisemom",
-      "animation": "assets/images/pixel-vtubers/nisemom-idle.webp",
-      "still": "assets/images/pixel-vtubers/nisemom-idle.png"
+      "login": "liina_min",
+      "name": "Liina_min",
+      "url": "https://www.twitch.tv/liina_min/about",
+      "avatar": "assets/images/streamers/liina_min.png",
+      "character": "liina_min",
+      "animation": "assets/images/pixel-vtubers/liina_min-idle.webp",
+      "still": "assets/images/pixel-vtubers/liina_min-idle.png"
     },
     {
-      "login": "vinsvas_vs",
-      "name": "Vin[s]Vas",
-      "url": "https://www.twitch.tv/vinsvas_vs",
-      "avatar": "assets/images/streamers/vinsvas_vs.png",
-      "character": "vinsvas_vs",
-      "animation": "assets/images/pixel-vtubers/vinsvas_vs-idle.webp",
-      "still": "assets/images/pixel-vtubers/vinsvas_vs-idle.png"
-    },
-    {
-      "login": "miss_evasya",
-      "name": "miss_evasya",
-      "url": "https://www.twitch.tv/miss_evasya",
-      "avatar": "assets/images/streamers/miss_evasya.png",
-      "character": null,
-      "animation": null,
-      "still": null
-    },
-    {
-      "login": "myrreska",
-      "name": "Myrreska",
-      "url": "https://www.twitch.tv/myrreska",
-      "avatar": "assets/images/streamers/myrreska.png",
-      "character": "myrreska",
-      "animation": "assets/images/pixel-vtubers/myrreska-idle.webp",
-      "still": "assets/images/pixel-vtubers/myrreska-idle.png"
-    },
-    {
-      "login": "xdongin",
-      "name": "xdongin",
-      "url": "https://www.twitch.tv/xdongin",
-      "avatar": "assets/images/streamers/xdongin.png",
-      "character": "xdongin",
-      "animation": "assets/images/pixel-vtubers/xdongin-idle.webp",
-      "still": "assets/images/pixel-vtubers/xdongin-idle.png"
+      "login": "lucavtuber",
+      "name": "LucaVtuber",
+      "url": "https://www.twitch.tv/lucavtuber",
+      "avatar": "assets/images/streamers/lucavtuber.png",
+      "character": "lucavtuber",
+      "animation": "assets/images/pixel-vtubers/lucavtuber-idle.webp",
+      "still": "assets/images/pixel-vtubers/lucavtuber-idle.png"
     },
     {
       "login": "luka_svetlov",
@@ -172,6 +100,42 @@
       "still": null
     },
     {
+      "login": "miss_evasya",
+      "name": "miss_evasya",
+      "url": "https://www.twitch.tv/miss_evasya",
+      "avatar": "assets/images/streamers/miss_evasya.png",
+      "character": null,
+      "animation": null,
+      "still": null
+    },
+    {
+      "login": "msvulpes",
+      "name": "MsVulpes",
+      "url": "https://www.twitch.tv/msvulpes",
+      "avatar": "assets/images/streamers/msvulpes.png",
+      "character": "msvulpes",
+      "animation": "assets/images/pixel-vtubers/msvulpes-idle.webp",
+      "still": "assets/images/pixel-vtubers/msvulpes-idle.png"
+    },
+    {
+      "login": "myrreska",
+      "name": "Myrreska",
+      "url": "https://www.twitch.tv/myrreska",
+      "avatar": "assets/images/streamers/myrreska.png",
+      "character": "myrreska",
+      "animation": "assets/images/pixel-vtubers/myrreska-idle.webp",
+      "still": "assets/images/pixel-vtubers/myrreska-idle.png"
+    },
+    {
+      "login": "nisemom",
+      "name": "Nisemom",
+      "url": "https://www.twitch.tv/nisemom",
+      "avatar": "assets/images/streamers/nisemom.png",
+      "character": "nisemom",
+      "animation": "assets/images/pixel-vtubers/nisemom-idle.webp",
+      "still": "assets/images/pixel-vtubers/nisemom-idle.png"
+    },
+    {
       "login": "plurrrentia",
       "name": "Plurrentia",
       "url": "https://www.twitch.tv/plurrrentia",
@@ -181,13 +145,58 @@
       "still": "assets/images/pixel-vtubers/plurrentia-idle.png"
     },
     {
-      "login": "akita_osi",
-      "name": "akita_osi",
-      "url": "https://www.twitch.tv/akita_osi",
-      "avatar": "assets/images/streamers/akita_osi.png",
-      "character": "akita_osi",
-      "animation": "assets/images/pixel-vtubers/akita_osi-idle.webp",
-      "still": "assets/images/pixel-vtubers/akita_osi-idle.png"
+      "login": "qumelly01",
+      "name": "Qumelly",
+      "url": "https://www.twitch.tv/qumelly01",
+      "avatar": "assets/images/streamers/qumelly01.png",
+      "character": "qumelly01",
+      "animation": "assets/images/pixel-vtubers/qumelly01-idle.webp",
+      "still": "assets/images/pixel-vtubers/qumelly01-idle.png"
+    },
+    {
+      "login": "satu_ris",
+      "name": "Satu_ris",
+      "url": "https://www.twitch.tv/satu_ris",
+      "avatar": "assets/images/streamers/satu_ris.png",
+      "character": "satu_ris",
+      "animation": "assets/images/pixel-vtubers/satu_ris-idle.webp",
+      "still": "assets/images/pixel-vtubers/satu_ris-idle.png"
+    },
+    {
+      "login": "strimerslavik",
+      "name": "StrimerSlavik",
+      "url": "https://www.twitch.tv/strimerslavik",
+      "avatar": "assets/images/streamers/strimerslavik.png",
+      "character": "strimerslavik",
+      "animation": "assets/images/pixel-vtubers/strimerslavik-stay.gif",
+      "still": "assets/images/pixel-vtubers/strimerslavik-idle.png"
+    },
+    {
+      "login": "sumin207",
+      "name": "Sumin",
+      "url": "https://www.twitch.tv/sumin207",
+      "avatar": "assets/images/streamers/sumin207.png",
+      "character": "sumin207",
+      "animation": "assets/images/pixel-vtubers/sumin207-idle.webp",
+      "still": "assets/images/pixel-vtubers/sumin207-idle.png"
+    },
+    {
+      "login": "vinsvas_vs",
+      "name": "Vin[s]Vas",
+      "url": "https://www.twitch.tv/vinsvas_vs",
+      "avatar": "assets/images/streamers/vinsvas_vs.png",
+      "character": "vinsvas_vs",
+      "animation": "assets/images/pixel-vtubers/vinsvas_vs-idle.webp",
+      "still": "assets/images/pixel-vtubers/vinsvas_vs-idle.png"
+    },
+    {
+      "login": "xdongin",
+      "name": "xdongin",
+      "url": "https://www.twitch.tv/xdongin",
+      "avatar": "assets/images/streamers/xdongin.png",
+      "character": "xdongin",
+      "animation": "assets/images/pixel-vtubers/xdongin-idle.webp",
+      "still": "assets/images/pixel-vtubers/xdongin-idle.png"
     }
   ],
   "gallery": [
@@ -195,72 +204,108 @@
       "game": "gremlins",
       "caption": "gallery.chaos",
       "images": {
-        "en": "assets/media/pixel/en/01-chaos-desktop.png",
-        "uk": "assets/media/pixel/uk/01-chaos-desktop.png",
-        "ru": "assets/media/pixel/ru/01-chaos-desktop.png"
+        "en": "assets/media/steam/01.jpg",
+        "uk": "assets/media/steam/01.jpg",
+        "ru": "assets/media/steam/01.jpg"
       }
     },
     {
       "game": "gremlins",
-      "caption": "gallery.vtubers",
+      "caption": "gallery.winter",
       "images": {
-        "en": "assets/media/pixel/en/02-vtubers.png",
-        "uk": "assets/media/pixel/uk/02-vtubers.png",
-        "ru": "assets/media/pixel/ru/02-vtubers.png"
+        "en": "assets/media/steam/02.jpg",
+        "uk": "assets/media/steam/02.jpg",
+        "ru": "assets/media/steam/02.jpg"
       }
     },
     {
       "game": "gremlins",
-      "caption": "gallery.editor",
+      "caption": "gallery.aurora",
       "images": {
-        "en": "assets/media/pixel/en/03-character-editor.png",
-        "uk": "assets/media/pixel/uk/03-character-editor.png",
-        "ru": "assets/media/pixel/ru/03-character-editor.png"
+        "en": "assets/media/steam/03.jpg",
+        "uk": "assets/media/steam/03.jpg",
+        "ru": "assets/media/steam/03.jpg"
       }
     },
     {
       "game": "gremlins",
       "caption": "gallery.characters",
       "images": {
-        "en": "assets/media/pixel/en/04-characters.png",
-        "uk": "assets/media/pixel/uk/04-characters.png",
-        "ru": "assets/media/pixel/ru/04-characters.png"
+        "en": "assets/media/steam/04.jpg",
+        "uk": "assets/media/steam/04.jpg",
+        "ru": "assets/media/steam/04.jpg"
       }
     },
     {
       "game": "gremlins",
-      "caption": "gallery.effects",
+      "caption": "gallery.snowballs",
       "images": {
-        "en": "assets/media/pixel/en/05-chaos-settings.png",
-        "uk": "assets/media/pixel/uk/05-chaos-settings.png",
-        "ru": "assets/media/pixel/ru/05-chaos-settings.png"
+        "en": "assets/media/steam/05.jpg",
+        "uk": "assets/media/steam/05.jpg",
+        "ru": "assets/media/steam/05.jpg"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.fireworks",
+      "images": {
+        "en": "assets/media/steam/06.jpg",
+        "uk": "assets/media/steam/06.jpg",
+        "ru": "assets/media/steam/06.jpg"
       }
     },
     {
       "game": "gremlins",
       "caption": "gallery.stream",
       "images": {
-        "en": "assets/media/pixel/en/06-stream-overview.png",
-        "uk": "assets/media/pixel/uk/06-stream-overview.png",
-        "ru": "assets/media/pixel/ru/06-stream-overview.png"
+        "en": "assets/media/steam/07.jpg",
+        "uk": "assets/media/steam/07.jpg",
+        "ru": "assets/media/steam/07.jpg"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.cursors",
+      "images": {
+        "en": "assets/media/steam/08.jpg",
+        "uk": "assets/media/steam/08.jpg",
+        "ru": "assets/media/steam/08.jpg"
       }
     },
     {
       "game": "gremlins",
       "caption": "gallery.workshop",
       "images": {
-        "en": "assets/media/pixel/en/07-workshop.png",
-        "uk": "assets/media/pixel/uk/07-workshop.png",
-        "ru": "assets/media/pixel/ru/07-workshop.png"
+        "en": "assets/media/steam/09.jpg",
+        "uk": "assets/media/steam/09.jpg",
+        "ru": "assets/media/steam/09.jpg"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.editor",
+      "images": {
+        "en": "assets/media/steam/10.jpg",
+        "uk": "assets/media/steam/10.jpg",
+        "ru": "assets/media/steam/10.jpg"
+      }
+    },
+    {
+      "game": "gremlins",
+      "caption": "gallery.effects",
+      "images": {
+        "en": "assets/media/steam/11.jpg",
+        "uk": "assets/media/steam/11.jpg",
+        "ru": "assets/media/steam/11.jpg"
       }
     },
     {
       "game": "gremlins",
       "caption": "gallery.clockwork",
       "images": {
-        "en": "assets/media/pixel/en/08-clockwork-desktop.png",
-        "uk": "assets/media/pixel/uk/08-clockwork-desktop.png",
-        "ru": "assets/media/pixel/ru/08-clockwork-desktop.png"
+        "en": "assets/media/steam/12.jpg",
+        "uk": "assets/media/steam/12.jpg",
+        "ru": "assets/media/steam/12.jpg"
       }
     }
   ],

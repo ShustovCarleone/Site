@@ -389,7 +389,7 @@
       ...character, id: character.character, kind: 'creator',
     }));
     const all = [...data.characters, ...playable].filter(hasSprite);
-    const pinned = ['sumin207','rei-ayanami','msvulpes'];
+    const pinned = ['satu_ris','sumin207','rei-ayanami','msvulpes'];
     const featured = [...pinned.map(id => all.find(character => character.id === id)).filter(Boolean), ...all.filter(character => !pinned.includes(character.id))];
     const card = character => {
       const article = document.createElement('article'); article.className = 'character-card'; article.dataset.character = character.id;
@@ -524,7 +524,7 @@
   applyLanguage(storedLanguage(), false);
   if (!isPrivacy) {
     setPage(location.hash.slice(1).split('?')[0]);
-    fetch('assets/pixel-data.json?v=20261214', {signal:AbortSignal.timeout(8000)}).then(response => { if (!response.ok) throw Error('Catalog unavailable'); return response.json(); }).then(result => {
+    fetch('assets/pixel-data.json?v=20261214-401', {signal:AbortSignal.timeout(8000)}).then(response => { if (!response.ok) throw Error('Catalog unavailable'); return response.json(); }).then(result => {
       if (!Array.isArray(result.creators) || !Array.isArray(result.characters) || !Array.isArray(result.gallery)) throw Error('Invalid catalog');
       data = result; renderGallery(); renderCharacters(); renderStreamers();
       if (route === 'collaboration') scrollToSection(route);
