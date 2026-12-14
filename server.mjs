@@ -2,6 +2,7 @@ import { createReadStream, existsSync, mkdirSync, readFileSync, renameSync, stat
 import { createServer } from 'node:http'
 import { extname, join, normalize, resolve, sep } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { createAccountRoutes } from './accounts.mjs'
 
 const root = fileURLToPath(new URL('.', import.meta.url))
 const resolvedRoot = resolve(root)
@@ -14,7 +15,7 @@ const visitorDataDir = process.env.VISITOR_DATA_DIR
 const visitorDataFile = join(visitorDataDir, 'visitor-stats.json')
 const activeVisitors = new Map()
 const activeWindowMs = 45_000
-const supportedSteamApps = new Set(['4981140', '4925710'])
+const supportedSteamApps = new Set(['4981140'])
 const steamNewsCache = new Map()
 const steamNewsCacheMs = 15 * 60 * 1000
 const steamMediaCache = new Map()
@@ -29,6 +30,7 @@ let saveTimer = null
 let visitsDirty = false
 
 mkdirSync(visitorDataDir, { recursive: true })
+const accountRoutes = createAccountRoutes({ dataDir: visitorDataDir, port, sendJson, sendRateLimit, allowRequest })
 
 function loadTotalVisits() {
   try {
@@ -82,7 +84,7 @@ function pruneProtectionState(now = Date.now()) {
 }
 
 function getClientIp(request) {
-  const railwayIp = request.headers['x-real-ip']
+  const railwayIp = process.env.RAILWAY_SERVICE_ID && request.headers['x-real-ip']
   if (typeof railwayIp === 'string' && railwayIp.length <= 64) return railwayIp
   return request.socket.remoteAddress || 'unknown'
 }
@@ -121,7 +123,7 @@ function securityHeaders(contentType = '') {
       "form-action 'self'",
       "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://cdn.jsdelivr.net",
       "style-src 'self' 'unsafe-inline'",
-      "img-src 'self' data: https://shared.akamai.steamstatic.com https://www.google.com https://*.google.com https://*.googleadservices.com https://*.doubleclick.net",
+      "img-src 'self' data: blob: https://shared.akamai.steamstatic.com https://www.google.com https://*.google.com https://*.googleadservices.com https://*.doubleclick.net",
       "connect-src 'self' https://video.akamai.steamstatic.com https://www.google-analytics.com https://*.google-analytics.com https://*.googleadservices.com https://*.doubleclick.net",
       "media-src 'self' blob: https://video.akamai.steamstatic.com",
       "font-src 'self' data:",
@@ -371,6 +373,7 @@ const mimeTypes = {
   '.woff2': 'font/woff2',
   '.css': 'text/css; charset=utf-8',
   '.html': 'text/html; charset=utf-8',
+  '.ico': 'image/vnd.microsoft.icon',
   '.js': 'text/javascript; charset=utf-8',
   '.jpeg': 'image/jpeg',
   '.jpg': 'image/jpeg',
@@ -398,6 +401,7 @@ function getFilePath(requestUrl) {
     '/privacy.html': 'privacy.html',
     '/robots.txt': 'robots.txt',
     '/sitemap.xml': 'sitemap.xml',
+    '/favicon.ico': 'assets/desktop-gremlins.ico',
     '/google831fe18e8943573a.html': 'google831fe18e8943573a.html',
   }
   const relativePath = routes[pathname]
@@ -421,6 +425,14 @@ const server = createServer((request, response) => {
     return
   }
   const pathname = requestUrl.pathname
+
+  if (accountRoutes.knownPath(pathname)) {
+    void accountRoutes.handle(request, response, requestUrl).catch(() => {
+      if (!response.headersSent) sendJson(response, 500, { error: 'server' })
+      else response.destroy()
+    })
+    return
+  }
 
   if (pathname === '/health') {
     if (!['GET', 'HEAD'].includes(request.method || 'GET')) {
@@ -496,7 +508,7 @@ const server = createServer((request, response) => {
   const extension = extname(filePath).toLowerCase()
   const fileSize = statSync(filePath).size
   const contentType = mimeTypes[extension] || 'application/octet-stream'
-  const cacheControl = ['.html', '.js', '.css'].includes(extension)
+  const cacheControl = ['.html', '.js', '.css', '.json'].includes(extension)
     ? 'no-cache'
     : 'public, max-age=604800, immutable'
   const baseHeaders = {
@@ -554,6 +566,7 @@ const server = createServer((request, response) => {
     stream.pipe(response)
   }
 })
+server.on('close', accountRoutes.close)
 
 server.requestTimeout = 15_000
 server.headersTimeout = 10_000

@@ -1,0 +1,763 @@
+{
+  "sourceConfig": "src/renderer/src/game/config.ts",
+  "sourceFeaturedStreamers": "src/shared/featuredStreamers.json",
+  "note": "Integrated creator models use production idle frames. Animated lossless WebP preserves the original pixels.",
+  "characters": [
+    {
+      "id": "lucavtuber",
+      "name": "LucaVtuber",
+      "twitchLogin": "lucavtuber",
+      "creatorUrl": "https://www.twitch.tv/lucavtuber",
+      "source": "src/renderer/public/sprites/Vtuber/LucaVtuber/stay.png",
+      "nativeFrameSize": 128,
+      "frameCount": 9,
+      "fps": 10,
+      "staticPng": "assets/images/pixel-vtubers/lucavtuber-idle.png",
+      "animatedWebp": "assets/images/pixel-vtubers/lucavtuber-idle.webp"
+    },
+    {
+      "id": "strimerslavik",
+      "name": "StrimerSlavik",
+      "twitchLogin": "strimerslavik",
+      "creatorUrl": "https://www.twitch.tv/strimerslavik",
+      "source": "src/renderer/public/sprites/Vtuber/strimerslavik/stay.png",
+      "nativeFrameSize": 128,
+      "staticPng": "assets/images/pixel-vtubers/strimerslavik-idle.png",
+      "animatedGif": "assets/images/pixel-vtubers/strimerslavik-stay.gif"
+    },
+    {
+      "id": "borschxo",
+      "name": "borschxo",
+      "twitchLogin": "borschxo",
+      "creatorUrl": "https://www.twitch.tv/borschxo",
+      "source": "src/renderer/public/sprites/Vtuber/borschxo/stay.png",
+      "nativeFrameSize": 128,
+      "staticPng": "assets/images/pixel-vtubers/borschxo-idle.png",
+      "animatedGif": "assets/images/pixel-vtubers/borschxo-stay.gif"
+    },
+    {
+      "id": "laura_mif",
+      "name": "Laura_mif",
+      "twitchLogin": "laura_mif_prasenz",
+      "creatorUrl": "https://www.twitch.tv/laura_mif_prasenz",
+      "source": "src/renderer/public/sprites/Vtuber/Laura_mif/stay.png",
+      "nativeFrameSize": 128,
+      "frameCount": 9,
+      "fps": 10,
+      "durationMs": 900,
+      "staticFrameIndex": 0,
+      "staticPng": "assets/images/pixel-vtubers/laura_mif-idle.png",
+      "spriteStripPng": "assets/images/pixel-vtubers/laura_mif-idle-strip.png",
+      "animatedWebp": "assets/images/pixel-vtubers/laura_mif-idle.webp",
+      "files": {
+        "staticPng": 5178,
+        "spriteStripPng": 19031,
+        "animatedWebp": 13274
+      },
+      "encodedFrameCount": 9,
+      "encodedDurationMs": 900,
+      "sourceSha256": "0ec835bb8eb32627d7a705fd6f90d075f13b03bbb780deec305201e1566675fa",
+      "originalGifs": {
+        "stay": {
+          "path": "assets/images/pixel-vtubers/laura_mif-stay.gif",
+          "source": "стрімер 6/stay.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 21216,
+          "sha256": "bc4fab202144d808294486ba0b0b256b111109f38224faf6d21cc79ff38f1ab4"
+        },
+        "love": {
+          "path": "assets/images/pixel-vtubers/laura_mif-love.gif",
+          "source": "стрімер 6/love.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 17634,
+          "sha256": "d6e2aab863f8c31f0344a94234e6e8a9c0269d155ea30c5e16ffdb23a02d00c0"
+        },
+        "eat": {
+          "path": "assets/images/pixel-vtubers/laura_mif-eat.gif",
+          "source": "стрімер 6/eat.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 19351,
+          "sha256": "15e458a674bf320706405c563a2b4d1d65981722799d5a682ef4a06ffba6b7af"
+        },
+        "jump": {
+          "path": "assets/images/pixel-vtubers/laura_mif-jump.gif",
+          "source": "стрімер 6/jump.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 17739,
+          "sha256": "d0930a2c26922f2a279cbfba8244b55a6d80f533b9f89eff40ec37fe74015101"
+        },
+        "click": {
+          "path": "assets/images/pixel-vtubers/laura_mif-click.gif",
+          "source": "стрімер 6/click.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 18870,
+          "sha256": "235b62a9b36811cfbbb79c609d48f2615bad3a11defdc4b1c75bba286613f36e"
+        },
+        "coffe": {
+          "path": "assets/images/pixel-vtubers/laura_mif-coffe.gif",
+          "source": "стрімер 6/coffe.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 21800,
+          "sha256": "9bea047346940781779a52dec8ff2af42bcd253ee55b16637f9b691d9f780197"
+        }
+      }
+    },
+    {
+      "id": "nisemom",
+      "name": "Nisemom",
+      "twitchLogin": "nisemom",
+      "creatorUrl": "https://www.twitch.tv/nisemom",
+      "source": "src/renderer/public/sprites/Vtuber/Nisemom/stay.png",
+      "nativeFrameSize": 128,
+      "frameCount": 9,
+      "fps": 10,
+      "durationMs": 900,
+      "staticFrameIndex": 0,
+      "staticPng": "assets/images/pixel-vtubers/nisemom-idle.png",
+      "spriteStripPng": "assets/images/pixel-vtubers/nisemom-idle-strip.png",
+      "animatedWebp": "assets/images/pixel-vtubers/nisemom-idle.webp",
+      "files": {
+        "staticPng": 4031,
+        "spriteStripPng": 13458,
+        "animatedWebp": 11912
+      },
+      "encodedFrameCount": 9,
+      "encodedDurationMs": 900,
+      "sourceSha256": "3f1f98e3693c1d3877b1bb69be71e50bf8f5fe8e5c3a64a325cb130c60f3a5db",
+      "originalGifs": {
+        "stay": {
+          "path": "assets/images/pixel-vtubers/nisemom-stay.gif",
+          "source": "стрімер 5/stay.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 19475,
+          "sha256": "8102f22d295341214ce7b2ec283c0f7b63ade6f72775f9600baceeb18f48d11b"
+        },
+        "love": {
+          "path": "assets/images/pixel-vtubers/nisemom-love.gif",
+          "source": "стрімер 5/love.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 19415,
+          "sha256": "bb3a217b3be48db5df87ec2dd88ee8f74fe32a7acd23155efccf0981a29cdc77"
+        },
+        "eat": {
+          "path": "assets/images/pixel-vtubers/nisemom-eat.gif",
+          "source": "стрімер 5/eat.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 16365,
+          "sha256": "0d2aa777a3dc4e7cf03a9593d7cddf71a3c9afda707501db7bace8095048d3d3"
+        },
+        "jump": {
+          "path": "assets/images/pixel-vtubers/nisemom-jump.gif",
+          "source": "стрімер 5/jump.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 19928,
+          "sha256": "7bfae99e35167131947c5be71a9d594ddce74bd7e278a34d52ce47e89f8f85fb"
+        },
+        "click": {
+          "path": "assets/images/pixel-vtubers/nisemom-click.gif",
+          "source": "стрімер 5/click.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 19786,
+          "sha256": "53489a002d3d2e4bda099ee4ec27e7f737554411a4d483c7452a6117752536e9"
+        },
+        "coffe": {
+          "path": "assets/images/pixel-vtubers/nisemom-coffe.gif",
+          "source": "стрімер 5/coffe.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 19419,
+          "sha256": "62f3cddef241c4bf9f4dcfef9b90890315604af0508a475a482e0940e5a3f232"
+        }
+      }
+    },
+    {
+      "id": "vinsvas_vs",
+      "name": "Vin[s]Vas",
+      "twitchLogin": "vinsvas_vs",
+      "creatorUrl": "https://www.twitch.tv/vinsvas_vs",
+      "source": "src/renderer/public/sprites/Vtuber/vinsvas_vs/stay.png",
+      "nativeFrameSize": 128,
+      "frameCount": 9,
+      "fps": 10,
+      "durationMs": 900,
+      "staticFrameIndex": 0,
+      "staticPng": "assets/images/pixel-vtubers/vinsvas_vs-idle.png",
+      "spriteStripPng": "assets/images/pixel-vtubers/vinsvas_vs-idle-strip.png",
+      "animatedWebp": "assets/images/pixel-vtubers/vinsvas_vs-idle.webp",
+      "files": {
+        "staticPng": 5501,
+        "spriteStripPng": 22300,
+        "animatedWebp": 14408
+      },
+      "encodedFrameCount": 9,
+      "encodedDurationMs": 900,
+      "sourceSha256": "66bcaadd353a4dce0a5e21a46d0d6ecd63bd82dbf2dc145d974319d414efb89d",
+      "originalGifs": {
+        "stay": {
+          "path": "assets/images/pixel-vtubers/vinsvas_vs-stay.gif",
+          "source": "стрімер 4/stay.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 20901,
+          "sha256": "00a30fed815432dd6b12f2f03996fdc8d05209df18ba1d8b3e91a055b0c9c671"
+        },
+        "love": {
+          "path": "assets/images/pixel-vtubers/vinsvas_vs-love.gif",
+          "source": "стрімер 4/love.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 18340,
+          "sha256": "535b9f1d5eb7f9d6b5f70e4f6315fa214298da7ef40923cf80c533a9d13c9b89"
+        },
+        "eat": {
+          "path": "assets/images/pixel-vtubers/vinsvas_vs-eat.gif",
+          "source": "стрімер 4/eat.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 7,
+          "durationMs": 700,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 16813,
+          "sha256": "eabb08820cf363edeea7f16f3ea1528ca58e262fa3b1bc0820ab611029a62a07"
+        },
+        "jump": {
+          "path": "assets/images/pixel-vtubers/vinsvas_vs-jump.gif",
+          "source": "стрімер 4/jump.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 18996,
+          "sha256": "5ae30e3da814d5ca3759b4de214a859f12cf64375254a1e34b4cbbe48c7866be"
+        },
+        "click": {
+          "path": "assets/images/pixel-vtubers/vinsvas_vs-click.gif",
+          "source": "стрімер 4/click.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 7,
+          "durationMs": 700,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 16496,
+          "sha256": "2ec197e99d5cdf230e6f5c84fe7b73dcf139c8ae4523006c4bedc663d21e2890"
+        },
+        "coffe": {
+          "path": "assets/images/pixel-vtubers/vinsvas_vs-coffe.gif",
+          "source": "стрімер 4/coffe.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 17419,
+          "sha256": "eb81d155228b48313061c9316fdf68a3de1fd554cca4de06f70aa3a800dd5ffa"
+        }
+      }
+    },
+    {
+      "id": "akita_osi",
+      "name": "Akita_osi",
+      "twitchLogin": "akita_osi",
+      "creatorUrl": "https://www.twitch.tv/akita_osi",
+      "source": "src/renderer/public/sprites/Vtuber/akita_osi/stay.png",
+      "nativeFrameSize": 128,
+      "frameCount": 8,
+      "fps": 10,
+      "durationMs": 800,
+      "staticFrameIndex": 0,
+      "staticPng": "assets/images/pixel-vtubers/akita_osi-idle.png",
+      "spriteStripPng": "assets/images/pixel-vtubers/akita_osi-idle-strip.png",
+      "animatedWebp": "assets/images/pixel-vtubers/akita_osi-idle.webp",
+      "files": {
+        "staticPng": 6355,
+        "spriteStripPng": 21983,
+        "animatedWebp": 16036
+      },
+      "encodedFrameCount": 8,
+      "encodedDurationMs": 800,
+      "sourceSha256": "564fc039c922c771310d4d66559fa437fc9589cdaf0eb2dd928c0f6f1a1268b5",
+      "originalGifs": {
+        "stay": {
+          "path": "assets/images/pixel-vtubers/akita_osi-stay.gif",
+          "source": "стрімер 3/stay.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 23145,
+          "sha256": "8ccdbc420a7e0545f59300b52a14391c9e6a68c2244a1fbf1e91459f775bf500"
+        },
+        "love": {
+          "path": "assets/images/pixel-vtubers/akita_osi-love.gif",
+          "source": "стрімер 3/love.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 7,
+          "durationMs": 700,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 20314,
+          "sha256": "52f0801ba7a6670173d6d1262fd142c08250dcfc212769a05e7ad3609f791aba"
+        },
+        "eat": {
+          "path": "assets/images/pixel-vtubers/akita_osi-eat.gif",
+          "source": "стрімер 3/eat.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 22917,
+          "sha256": "65f8550d17d8af16d8fefab0ccb41d06cc305ac5d440291af85805b40c902967"
+        },
+        "jump": {
+          "path": "assets/images/pixel-vtubers/akita_osi-jump.gif",
+          "source": "стрімер 3/jump.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 23372,
+          "sha256": "1f2964d8256e75b848ec15a4f1a5566297d68a8b235f98d4cc3e1d988b00864b"
+        },
+        "click": {
+          "path": "assets/images/pixel-vtubers/akita_osi-click.gif",
+          "source": "стрімер 3/click.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 9,
+          "durationMs": 900,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 25083,
+          "sha256": "2ac5b086b4495ced3678d87e776d9742fc4d4ff1533f0ede55ef0e7ed1ee76b4"
+        },
+        "coffe": {
+          "path": "assets/images/pixel-vtubers/akita_osi-coffe.gif",
+          "source": "стрімер 3/coffe.gif",
+          "width": 128,
+          "height": 128,
+          "frameCount": 8,
+          "durationMs": 800,
+          "frameDurationsMs": [
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100,
+            100
+          ],
+          "bytes": 24310,
+          "sha256": "a605560a776a1fa50571834bcfb53b8ed13d30f0755712d8457ebb6d7d1027c7"
+        }
+      }
+    },
+    {
+      "id": "plurrentia",
+      "name": "Plurrentia",
+      "twitchLogin": "plurrrentia",
+      "creatorUrl": "https://www.twitch.tv/plurrrentia",
+      "source": "src/renderer/public/sprites/Vtuber/Plurrentia/stay.png",
+      "nativeFrameSize": 128,
+      "frameCount": 8,
+      "fps": 10,
+      "durationMs": 800,
+      "staticFrameIndex": 0,
+      "staticPng": "assets/images/pixel-vtubers/plurrentia-idle.png",
+      "spriteStripPng": "assets/images/pixel-vtubers/plurrentia-idle-strip.png",
+      "animatedWebp": "assets/images/pixel-vtubers/plurrentia-idle.webp",
+      "files": {
+        "staticPng": 6697,
+        "spriteStripPng": 22763,
+        "animatedWebp": 16912
+      },
+      "encodedFrameCount": 8,
+      "encodedDurationMs": 800,
+      "sourceSha256": "ca9d4b3cb94ddbaa24b9a17ea60f1dca0d40a0f061066d50d96bfa7cbb381e38"
+    },
+    {
+      "id": "xdongin",
+      "name": "xdongin",
+      "twitchLogin": "xdongin",
+      "creatorUrl": "https://www.twitch.tv/xdongin",
+      "source": "src/renderer/public/sprites/Vtuber/xdongin/stay.png",
+      "nativeFrameSize": 128,
+      "frameCount": 8,
+      "fps": 10,
+      "durationMs": 800,
+      "staticFrameIndex": 0,
+      "staticPng": "assets/images/pixel-vtubers/xdongin-idle.png",
+      "spriteStripPng": "assets/images/pixel-vtubers/xdongin-idle-strip.png",
+      "animatedWebp": "assets/images/pixel-vtubers/xdongin-idle.webp",
+      "files": {
+        "staticPng": 4729,
+        "spriteStripPng": 21667,
+        "animatedWebp": 13264
+      },
+      "encodedFrameCount": 8,
+      "encodedDurationMs": 800,
+      "sourceSha256": "1e20e74b5292814162096f2b11fff99a041f2e5f554554050741e5ef79b648cb"
+    },
+    {
+      "id": "myrreska",
+      "name": "Myrreska",
+      "twitchLogin": "myrreska",
+      "creatorUrl": "https://www.twitch.tv/myrreska",
+      "source": "src/renderer/public/sprites/Vtuber/Myrreska/stay.png",
+      "nativeFrameSize": 164,
+      "frameCount": 25,
+      "fps": 10,
+      "durationMs": 2500,
+      "staticFrameIndex": 0,
+      "staticPng": "assets/images/pixel-vtubers/myrreska-idle.png",
+      "spriteStripPng": "assets/images/pixel-vtubers/myrreska-idle-strip.png",
+      "animatedWebp": "assets/images/pixel-vtubers/myrreska-idle.webp",
+      "files": {
+        "staticPng": 7020,
+        "spriteStripPng": 26514,
+        "animatedWebp": 20314
+      },
+      "encodedFrameCount": 17,
+      "encodedDurationMs": 2500,
+      "sourceSha256": "68d373e12dcc4a67d9d00c09884f060f2f789e8a7404752fa6645bd4cfa06f1c"
+    }
+  ],
+  "featuredStreamers": [
+    {
+      "login": "strimerslavik",
+      "displayName": "StrimerSlavik",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/925ee6e1-1b79-46b2-afaa-fcadbdcde15d-profile_image-300x300.png",
+      "integratedCharacterId": "strimerslavik"
+    },
+    {
+      "login": "borschxo",
+      "displayName": "borschxo",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/0ea5f824-003d-4f0d-9082-2529ad587b09-profile_image-300x300.png",
+      "integratedCharacterId": "borschxo"
+    },
+    {
+      "login": "laura_mif_prasenz",
+      "displayName": "Laura_mif",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/baef6c22-8b2a-499b-b936-607de14b99c7-profile_image-70x70.png",
+      "integratedCharacterId": "laura_mif"
+    },
+    {
+      "login": "nisemom",
+      "displayName": "Nisemom",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/e2514562-0570-447e-a9d4-2439061681d2-profile_image-300x300.png",
+      "integratedCharacterId": "nisemom"
+    },
+    {
+      "login": "vinsvas_vs",
+      "displayName": "Vin[s]Vas",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/162c93ee-e42d-468b-9664-2903293ea87b-profile_image-300x300.jpeg",
+      "integratedCharacterId": "vinsvas_vs"
+    },
+    {
+      "login": "miss_evasya",
+      "displayName": "miss_evasya",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/a8b30737-e0a3-4038-a904-d6cadf39bd22-profile_image-300x300.png",
+      "integratedCharacterId": null
+    },
+    {
+      "login": "myrreska",
+      "displayName": "Myrreska",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/af443028-dbb1-41b8-a649-0a8bcc8a3770-profile_image-300x300.png",
+      "integratedCharacterId": "myrreska"
+    },
+    {
+      "login": "xdongin",
+      "displayName": "xdongin",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/f1962147-dcf7-4f32-9a7a-50fdd967d265-profile_image-300x300.png",
+      "integratedCharacterId": "xdongin"
+    },
+    {
+      "login": "luka_svetlov",
+      "displayName": "Luka_Svetlov",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/ce78117d-8a7b-4b2b-a8f5-e1e498c67b3f-profile_image-300x300.png",
+      "integratedCharacterId": null
+    },
+    {
+      "login": "plurrrentia",
+      "displayName": "Plurrentia",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/0d5d473a-ef10-4599-b7bf-f3a08fec2635-profile_image-300x300.png",
+      "integratedCharacterId": "plurrentia"
+    },
+    {
+      "login": "akita_osi",
+      "displayName": "akita_osi",
+      "avatarUrl": "https://static-cdn.jtvnw.net/jtv_user_pictures/08318d5c-7452-4c84-8c2d-d62c5490e965-profile_image-300x300.png",
+      "integratedCharacterId": "akita_osi"
+    }
+  ],
+  "lineup": "assets/images/pixel-vtubers/vtuber-lineup.png"
+}

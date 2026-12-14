@@ -7,9 +7,13 @@
   "scripts": {
     "start": "node server.mjs",
     "prepare:content": "node tools/prepare-pixel-site.mjs",
-    "check": "node --check server.mjs && node --check assets/pixel-site.js && node --check tools/prepare-pixel-site.mjs"
+    "check": "node --check server.mjs && node --check accounts.mjs && node --check assets/pixel-site.js && node --check assets/site-forms.js && node --check tools/prepare-pixel-site.mjs",
+    "test": "node --test test/*.test.mjs"
   },
   "engines": {
-    "node": ">=20"
+    "node": "24.x"
+  },
+  "dependencies": {
+    "google-auth-library": "^11.3.4"
   }
 }
