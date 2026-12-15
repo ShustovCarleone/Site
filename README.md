@@ -5,7 +5,7 @@ A dark graphite design with muted blue accents based on the Desktop Gremlins Ste
 The website includes:
 
 - Home, Game, Characters, Gallery, Creators, Commissions, Contact, Account and Privacy in Ukrainian, Russian and English.
-- An interactive Laura_mif demo and a filterable catalog of the in-game cast, including Rei Ayanami and MsVulpes.
+- An interactive Satu_ris and Qumelly demo and a filterable catalog of the in-game cast, including Rei Ayanami and MsVulpes.
 - The Creators page reads the same catalog to show animated VTuber gremlins, project partners and collaboration details.
 - Eight localized Desktop Gremlins screenshots with a keyboard-accessible image viewer.
 - Desktop Gremlins 3.6.9 release notes, Sumin’s animation showcase, the official Steam feed, and community and support links.

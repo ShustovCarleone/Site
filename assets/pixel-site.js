@@ -8,7 +8,7 @@
       'hero.description': 'Посели гремлінів на робочому столі. Годуй їх, прикрашай екран і вирішуй, скільки хаосу їм дозволити.',
       'hero.meet': 'Переглянути персонажів', 'home.featuresTitle': 'Що вміє гремлін',
       'store.subtitle': 'Піксельний компаньйон для Windows', 'store.demoTitle': 'Пограй із гремліном',
-      'store.demoBody': 'Пригости Laura_mif, погладь її або запропонуй їй підстрибнути.',
+      'store.demoBody': 'Пригости Satu_ris, погладь її або запропонуй їй підстрибнути.',
       'games.title': 'Гра', 'games.intro': 'Дізнайся, що можна робити у Desktop Gremlins.',
       'games.castArt': 'MsVulpes, Рей Аянамі й LucaVtuber',
       'gallery.title': 'Скріншоти', 'gallery.intro': 'Кадри з Desktop Gremlins. Натисни на зображення, щоб збільшити його.',
@@ -25,7 +25,7 @@
       'hero.description': 'Посели гремлинов на рабочем столе. Корми их, украшай экран и решай, сколько хаоса им позволить.',
       'hero.meet': 'Посмотреть персонажей', 'home.featuresTitle': 'Что умеет гремлин',
       'store.subtitle': 'Пиксельный компаньон для Windows', 'store.demoTitle': 'Поиграй с гремлином',
-      'store.demoBody': 'Угости Laura_mif, погладь её или предложи ей подпрыгнуть.',
+      'store.demoBody': 'Угости Satu_ris, погладь её или предложи ей подпрыгнуть.',
       'games.title': 'Игра', 'games.intro': 'Узнай, что можно делать в Desktop Gremlins.',
       'games.castArt': 'MsVulpes, Рей Аянами и LucaVtuber',
       'gallery.title': 'Скриншоты', 'gallery.intro': 'Кадры из Desktop Gremlins. Нажми на изображение, чтобы увеличить его.',
@@ -42,7 +42,7 @@
       'hero.description': 'Give your gremlins a home on your desktop. Feed them, decorate their space, and decide how much chaos to allow.',
       'hero.meet': 'Browse characters', 'home.featuresTitle': 'What your gremlins can do',
       'store.subtitle': 'A pixel companion for Windows', 'store.demoTitle': 'Play with a gremlin',
-      'store.demoBody': 'Give Laura_mif a treat, pet her, or see her jump.',
+      'store.demoBody': 'Give Satu_ris a treat, pet her, or see her jump.',
       'games.title': 'The game', 'games.intro': 'Explore what you can do in Desktop Gremlins.',
       'games.castArt': 'MsVulpes, Rei Ayanami and LucaVtuber',
       'gallery.title': 'Screenshots', 'gallery.intro': 'Scenes from Desktop Gremlins. Select an image to enlarge it.',
@@ -308,15 +308,16 @@
   $$('[data-demo-action]').forEach(button => button.addEventListener('click', () => {
     const action = button.dataset.demoAction;
     if (!['eat','love','jump'].includes(action)) return;
-    const image = $('[data-demo-character]');
+    const images = $$('[data-demo-character]');
     clearTimeout(demoTimer);
     demoReply = 'demo.' + action + 'Reply';
     $('[data-demo-message]').textContent = t(demoReply);
     $$('[data-demo-action]').forEach(control => control.classList.toggle('active', control === button));
-    image.src = 'assets/images/pixel-vtubers/laura_mif-' + action + '.gif?play=' + (++demoSequence);
+    const play = ++demoSequence;
+    images.forEach(image => { image.src = 'assets/images/pixel-vtubers/' + image.dataset.demoId + '-' + action + '.webp?play=' + play; });
     demoTimer = setTimeout(() => {
       demoReply = 'demo.idle';
-      image.src = reducedMotion.matches ? image.dataset.still : image.dataset.motion;
+      images.forEach(image => { image.src = reducedMotion.matches ? image.dataset.still : image.dataset.motion; });
       $('[data-demo-message]').textContent = t(demoReply);
       $$('[data-demo-action]').forEach(control => control.classList.remove('active'));
     }, 2400);
